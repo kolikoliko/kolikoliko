@@ -1,4 +1,4 @@
-## Hi there. I'm kolikoliko, thanks👋
+## Hi,I'm kolikoliko👋
 
 <!--
 **kolikoliko/kolikoliko** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
